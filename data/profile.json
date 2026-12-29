@@ -1,0 +1,21 @@
+{
+  "links": {
+    "Email": "mailto:s2310594@u.tsukuba.ac.jp",
+    "GitHub": "https://github.com/tamaoT",
+    "LinkedIn": "https://www.linkedin.com/in/tamao-takahashi-24b298291/",
+    "Résumé": "https://tamaot.github.io/portfolio/static/media/resume.8e18aef3110bbf340bb2.pdf"
+  },
+  "photo": "assets/portrait.jpg",
+  "en": [
+    "Tamao Takahashi",
+    "Computer Science · University of Tsukuba",
+    "I study memory systems for high-performance computing. At RIKEN, I use gem5 to investigate how replacing SRAM with SOT-MRAM in an L2 cache affects performance.",
+    "I’m also interested in gender equity in computing. I mentor girls as they build their first technology projects and explore paths into STEM."
+  ],
+  "ja": [
+    "高橋 玉緒",
+    "筑波大学 情報学群 情報科学類",
+    "高性能計算を支えるメモリシステムを研究しています。理化学研究所との共同研究では、L2キャッシュのSRAMをSOT-MRAMに置き換えると性能がどう変わるかを、gem5で調べています。",
+    "情報分野のジェンダー格差にも関心があります。女子中高生がプログラミングに挑戦したり、理系への進路を考えたりする場で、メンターとして活動しています。"
+  ]
+}

@@ -1,0 +1,244 @@
+[
+  {
+    "category": "research",
+    "date": "2027-02",
+    "end": "",
+    "en": [
+      "RIKEN R-CCS · Incoming trainee",
+      "I will officially join RIKEN as a trainee in February 2027."
+    ],
+    "ja": [
+      "理化学研究所 計算科学研究センター｜研修生（予定）",
+      "2027年2月から正式に理研の研修生として研究に取り組む予定です。"
+    ],
+    "news": {
+      "en": "I will join RIKEN R-CCS as a trainee in February 2027.",
+      "ja": "理研R-CCSで研修生として研究を始める予定です。"
+    }
+  },
+  {
+    "category": "honors",
+    "date": "2026-12",
+    "end": "",
+    "en": [
+      "9th Caterpillar STEM Award",
+      "Grand Prize, Student Division"
+    ],
+    "ja": [
+      "第9回キャタピラーSTEM賞",
+      "学生部門 最優秀賞"
+    ],
+    "news": {
+      "en": "I received the Grand Prize in the student division of the 9th Caterpillar STEM Award.",
+      "ja": "第9回キャタピラーSTEM賞の学生部門で最優秀賞を受賞しました。"
+    }
+  },
+  {
+    "category": "talks",
+    "date": "2026-12",
+    "end": "",
+    "en": [
+      "When Does Larger SOT-MRAM Cache Capacity Outweigh Its Latency Penalty?",
+      "HPC Asia 2027 · Accepted for poster presentation."
+    ],
+    "ja": [
+      "When Does Larger SOT-MRAM Cache Capacity Outweigh Its Latency Penalty?",
+      "HPC Asia 2027｜ポスター発表に採択。"
+    ],
+    "news": {
+      "en": "Our poster was accepted for HPC Asia 2027.",
+      "ja": "HPC Asia 2027にポスターが採択されました。"
+    }
+  },
+  {
+    "category": "honors",
+    "date": "2026-12",
+    "end": "",
+    "en": [
+      "3rd ACM Asian School on HPC and AI",
+      "Selected to attend in Singapore in March 2027, with travel support from RIKEN R-CCS."
+    ],
+    "ja": [
+      "第3回 ACM Asian School on HPC and AI",
+      "2027年3月にシンガポールで開催予定。理研R-CCSの渡航支援を受けて参加予定。"
+    ],
+    "news": {
+      "en": "I was selected for the ACM Asian School on HPC and AI in Singapore.",
+      "ja": "シンガポールで開催されるACM Asian School on HPC and AIの参加者に選ばれました。"
+    }
+  },
+  {
+    "category": "outreach",
+    "date": "2026-09",
+    "end": "now",
+    "en": [
+      "Waffle · Technovation Girls",
+      "As an intern, I mentor middle and high school girls developing projects for Technovation Girls. We work through programming concepts and debug their code together."
+    ],
+    "ja": [
+      "NPO法人Waffle｜Technovation Girls",
+      "インターンとして、Technovation Girlsに挑む女子中高生の開発を支援しています。プログラミングの考え方を伝え、一緒にコードの不具合を探します。"
+    ]
+  },
+  {
+    "category": "outreach",
+    "date": "2026-04",
+    "end": "2026-07",
+    "en": [
+      "Mitsubishi · Rikei Blossom",
+      "I helped plan and run STEM outreach events and mentored girls in workshops about choosing a field of study."
+    ],
+    "ja": [
+      "三菱みらい育成財団｜理系ブロッサム",
+      "女子生徒が理系の進路を考えるイベントの企画・運営に携わり、ワークショップで参加者の相談に乗りました。"
+    ],
+    "url": "https://www.mmfe.or.jp/special/rikei2026/"
+  },
+  {
+    "category": "research",
+    "date": "2026-02",
+    "end": "2026-03",
+    "en": [
+      "NTT Device Innovation Center",
+      "As a research intern in Atsugi, I ran large language model benchmarks to identify communication bottlenecks between disaggregated GPUs and CPUs."
+    ],
+    "ja": [
+      "NTT デバイスイノベーションセンタ",
+      "厚木での研究インターンで、GPUとCPUを分離した構成を評価しました。大規模言語モデルのベンチマークを実行し、通信のボトルネックを分析しました。"
+    ]
+  },
+  {
+    "category": "talks",
+    "date": "2026-01",
+    "end": "",
+    "en": [
+      "Can SOT-MRAM replace SRAM in modern HPC CPUs? A case study utilizing gem5 and STREAM",
+      "Tamao Takahashi, Jens Domke and Shigeki Tomishima · Poster, SCA/HPCAsia 2026, Osaka."
+    ],
+    "ja": [
+      "Can SOT-MRAM replace SRAM in modern HPC CPUs? A case study utilizing gem5 and STREAM",
+      "Tamao Takahashi, Jens Domke, Shigeki Tomishima ｜ SCA/HPCAsia 2026、大阪、ポスター発表。"
+    ],
+    "url": "https://www.sc-asia.org/2026/data/poster/post251.pdf"
+  },
+  {
+    "category": "projects",
+    "date": "2025-09",
+    "end": "2026-05",
+    "en": [
+      "enPiT · Rakuraku Notion",
+      "Our six-person team built a Chrome extension for collecting creative references in Notion. I helped run product demos, gathered feedback and reviewed code. We received an Excellence Award at the University of Tsukuba."
+    ],
+    "ja": [
+      "筑波大学 enPiT｜らくらくNotion",
+      "6人でクリエイター向けの資料管理用Chrome拡張を開発し、学内優秀賞を受賞。デモや聞き取り、コードレビューを担当しました。"
+    ],
+    "honor": {
+      "en": [
+        "Excellence Award · University of Tsukuba",
+        "Our enPiT team received this campus award for Rakuraku Notion. Dates refer to the project period."
+      ],
+      "ja": [
+        "筑波大学 enPiT 学内優秀賞",
+        "「らくらくNotion」でチーム受賞。日付はプロジェクトの実施期間です。"
+      ]
+    },
+    "work": "notion"
+  },
+  {
+    "category": "research",
+    "date": "2025-08",
+    "end": "now",
+    "en": [
+      "RIKEN Center for Computational Science",
+      "I work with Jens Domke’s team on SOT-MRAM caches. I modify memory models in gem5 and compare how different workloads respond to cache size and access latency."
+    ],
+    "ja": [
+      "理化学研究所 計算科学研究センター",
+      "Jens Domke氏のチームとSOT-MRAMキャッシュを共同研究しています。gem5のメモリモデルを変更し、容量やアクセス遅延の影響をワークロードごとに比較しています。"
+    ]
+  },
+  {
+    "category": "research",
+    "date": "2025-04",
+    "end": "2025-07",
+    "en": [
+      "CEA–SPINTEC · Grenoble",
+      "I measured how SOT-MRAM devices switch at different temperatures and analyzed the resulting waveforms in Python."
+    ],
+    "ja": [
+      "CEA–SPINTEC｜グルノーブル",
+      "研究インターンで、温度によってSOT-MRAMのスイッチング特性がどう変化するかを測定し、取得した波形をPythonで解析しました。"
+    ]
+  },
+  {
+    "category": "education",
+    "date": "2024-09",
+    "end": "2025-07",
+    "en": [
+      "Université Grenoble Alpes",
+      "Exchange student in Grenoble, France."
+    ],
+    "ja": [
+      "グルノーブル・アルプ大学",
+      "フランス・グルノーブルに交換留学。"
+    ]
+  },
+  {
+    "category": "education",
+    "date": "2024-09",
+    "end": "now",
+    "en": [
+      "University of Tsukuba · Computer Science",
+      "I transferred from comparative culture to computer science. I expect to graduate in March 2028."
+    ],
+    "ja": [
+      "筑波大学 情報学群 情報科学類",
+      "比較文化学類から転類。2028年3月卒業予定。"
+    ]
+  },
+  {
+    "category": "outreach",
+    "date": "2023-09",
+    "end": "2024-08",
+    "en": [
+      "Prince Eibei Gakuin",
+      "I taught English to middle and high school students and helped run after-school activities for children."
+    ],
+    "ja": [
+      "プリンス英米学院",
+      "中高生の英語指導と、子ども向けの放課後プログラムを担当しました。"
+    ]
+  },
+  {
+    "category": "education",
+    "date": "2023-04",
+    "end": "2024-08",
+    "en": [
+      "University of Tsukuba · Comparative Culture",
+      "I began my undergraduate studies in the humanities."
+    ],
+    "ja": [
+      "筑波大学 人文・文化学群 比較文化学類",
+      "人文系の学びから大学生活をスタートしました。"
+    ]
+  },
+  {
+    "category": "honors",
+    "date": "2024-08",
+    "end": "",
+    "period": {
+      "en": "Spring 2024",
+      "ja": "2024年度 春学期"
+    },
+    "en": [
+      "First place · Digital archive data analysis",
+      "I studied how water features in interactive media art using SPARQL and MeCab. Course grade 100/100."
+    ],
+    "ja": [
+      "文化学データ演習Ⅱ｜授業内コンペ1位",
+      "「水」をテーマにした体験型メディアアートを分析しました。授業の評点は100点満点中100点でした。"
+    ],
+    "work": "water"
+  }
+]
